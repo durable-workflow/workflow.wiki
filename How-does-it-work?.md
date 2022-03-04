@@ -1,4 +1,4 @@
-# How does it work?
+# Overview
 The library uses Laravel queued jobs and event sourced persistence to create durable coroutines.
 
 ## Queues
